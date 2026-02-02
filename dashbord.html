@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body onload="checkAuth()">
+
+<header>
+  <h1>Consultorio Médico</h1>
+  <button onclick="logout()">Cerrar sesión</button>
+</header>
+
+<main class="container">
+  <h2>Panel del Paciente</h2>
+
+  <div class="panel">
+    <h3>Especialidades</h3>
+    <ul>
+      <li>Clínica médica</li>
+      <li>Cardiología</li>
+      <li>Pediatría</li>
+      <li>Dermatología</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h3>Turnos</h3>
+    <p>Sistema de turnos en desarrollo.</p>
+  </div>
+
+  <a href="profile.html" class="link">Ver mi perfil</a>
+</main>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
